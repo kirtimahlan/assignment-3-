@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <img src="https://abhijitrealtors.com/wp-content/uploads/2024/07/6515859.webp"alt="Profile Photo">
+        <h1>Hi, I am kirti </h1>
+        <p>this is my portfolio</p>
+    </div>
+
+    <!-- About Section -->
+    <div class="section">
+        <h2>About Me</h2>
+        <p>
+            I'm B.Teech 1st year student
+
+            
+        </p>
+    </div>
+
+    <!-- Skills Section -->
+    <div class="section">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript</div>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div class="section projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>Project 1</h3>
+            <p>A simple HTML & CSS webpage.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project 2</h3>
+            <p>python projects.</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="section contact-form">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="kirti">
+            <input type="email" placeholder="XYZ@gmail.com">
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <footer>
+        © 2025 . All rights reserved.
+    </footer>
+
+</body>
+</html>
